@@ -20,7 +20,7 @@ namespace Aster.Net.Interfaces.Clients.SpotV3Api
         /// Subscribe to aggregated trade updates
         /// <para>
         /// Docs:<br />
-        /// <a href="https://github.com/asterdex/api-docs/blob/master/aster-finance-spot-api.md#collection-transaction-flow" /><br />
+        /// <a href="https://asterdex.github.io/aster-api-website/spot-v3/websocket-market-streams/#collection-transaction-flow" /><br />
         /// Endpoint:<br />
         /// &lt;symbol&gt;@aggTrade
         /// </para>
@@ -35,7 +35,7 @@ namespace Aster.Net.Interfaces.Clients.SpotV3Api
         /// Subscribe to aggregated trade updates
         /// <para>
         /// Docs:<br />
-        /// <a href="https://github.com/asterdex/api-docs/blob/master/aster-finance-spot-api.md#collection-transaction-flow" /><br />
+        /// <a href="https://asterdex.github.io/aster-api-website/spot-v3/websocket-market-streams/#collection-transaction-flow" /><br />
         /// Endpoint:<br />
         /// &lt;symbol&gt;@aggTrade
         /// </para>
@@ -50,7 +50,7 @@ namespace Aster.Net.Interfaces.Clients.SpotV3Api
         /// More info about high-performance mode can be found here: <a href="https://cryptoexchange.jkorf.dev/client-libs/features/performance" />
         /// <para>
         /// Docs:<br />
-        /// <a href="https://github.com/asterdex/api-docs/blob/master/aster-finance-spot-api.md#collection-transaction-flows" /><br />
+        /// <a href="https://asterdex.github.io/aster-api-website/spot-v3/websocket-market-streams/#collection-transaction-flow" /><br />
         /// Endpoint:<br />
         /// &lt;symbol&gt;@aggTrade
         /// </para>
@@ -65,7 +65,7 @@ namespace Aster.Net.Interfaces.Clients.SpotV3Api
         /// Subscribe to kline/candlestick updates
         /// <para>
         /// Docs:<br />
-        /// <a href="https://github.com/asterdex/api-docs/blob/master/aster-finance-spot-api.md#k-line-streams" /><br />
+        /// <a href="https://asterdex.github.io/aster-api-website/spot-v3/websocket-market-streams/#k-line-streams" /><br />
         /// Endpoint:<br />
         /// &lt;symbol&gt;@kline_&lt;interval&gt;
         /// </para>
@@ -81,7 +81,7 @@ namespace Aster.Net.Interfaces.Clients.SpotV3Api
         /// Subscribe to kline/candlestick updates
         /// <para>
         /// Docs:<br />
-        /// <a href="https://github.com/asterdex/api-docs/blob/master/aster-finance-spot-api.md#k-line-streams" /><br />
+        /// <a href="https://asterdex.github.io/aster-api-website/spot-v3/websocket-market-streams/#k-line-streams" /><br />
         /// Endpoint:<br />
         /// &lt;symbol&gt;@kline_&lt;interval&gt;
         /// </para>
@@ -97,7 +97,7 @@ namespace Aster.Net.Interfaces.Clients.SpotV3Api
         /// Subscribe to kline/candlestick updates
         /// <para>
         /// Docs:<br />
-        /// <a href="https://github.com/asterdex/api-docs/blob/master/aster-finance-spot-api.md#k-line-streams" /><br />
+        /// <a href="https://asterdex.github.io/aster-api-website/spot-v3/websocket-market-streams/#k-line-streams" /><br />
         /// Endpoint:<br />
         /// &lt;symbol&gt;@kline_&lt;interval&gt;
         /// </para>
@@ -113,7 +113,7 @@ namespace Aster.Net.Interfaces.Clients.SpotV3Api
         /// Subscribe to kline/candlestick updates
         /// <para>
         /// Docs:<br />
-        /// <a href="https://github.com/asterdex/api-docs/blob/master/aster-finance-spot-api.md#k-line-streams" /><br />
+        /// <a href="https://asterdex.github.io/aster-api-website/spot-v3/websocket-market-streams/#k-line-streams" /><br />
         /// Endpoint:<br />
         /// &lt;symbol&gt;@kline_&lt;interval&gt;
         /// </para>
@@ -130,7 +130,7 @@ namespace Aster.Net.Interfaces.Clients.SpotV3Api
         /// Subscribe to mini price ticker updates for all symbols
         /// <para>
         /// Docs:<br />
-        /// <a href="https://github.com/asterdex/api-docs/blob/master/aster-finance-spot-api.md#simplified-ticker-by-symbol" /><br />
+        /// <a href="https://asterdex.github.io/aster-api-website/spot-v3/websocket-market-streams/#compact-tickers-for-all-symbols-in-the-entire-market" /><br />
         /// Endpoint:<br />
         /// !miniTicker@arr
         /// </para>
@@ -144,7 +144,7 @@ namespace Aster.Net.Interfaces.Clients.SpotV3Api
         /// Subscribe to mini price ticker updates
         /// <para>
         /// Docs:<br />
-        /// <a href="https://github.com/asterdex/api-docs/blob/master/aster-finance-spot-api.md#simplified-ticker-by-symbol" /><br />
+        /// <a href="https://asterdex.github.io/aster-api-website/spot-v3/websocket-market-streams/#simplified-ticker-by-symbol" /><br />
         /// Endpoint:<br />
         /// &lt;symbol&gt;@miniTicker
         /// </para>
@@ -159,7 +159,7 @@ namespace Aster.Net.Interfaces.Clients.SpotV3Api
         /// Subscribe to mini price ticker updates
         /// <para>
         /// Docs:<br />
-        /// <a href="https://github.com/asterdex/api-docs/blob/master/aster-finance-spot-api.md#simplified-ticker-by-symbol" /><br />
+        /// <a href="https://asterdex.github.io/aster-api-website/spot-v3/websocket-market-streams/#simplified-ticker-by-symbol" /><br />
         /// Endpoint:<br />
         /// &lt;symbol&gt;@miniTicker
         /// </para>
@@ -174,7 +174,7 @@ namespace Aster.Net.Interfaces.Clients.SpotV3Api
         /// More info about high-performance mode can be found here: <a href="https://cryptoexchange.jkorf.dev/client-libs/features/performance" />
         /// <para>
         /// Docs:<br />
-        /// <a href="https://github.com/asterdex/api-docs/blob/master/aster-finance-spot-api.md#simplified-ticker-by-symbol" /><br />
+        /// <a href="https://asterdex.github.io/aster-api-website/spot-v3/websocket-market-streams/#simplified-ticker-by-symbol" /><br />
         /// Endpoint:<br />
         /// &lt;symbol&gt;@miniTicker
         /// </para>
@@ -189,7 +189,7 @@ namespace Aster.Net.Interfaces.Clients.SpotV3Api
         /// Subscribe to price ticker updates for all symbols
         /// <para>
         /// Docs:<br />
-        /// <a href="https://github.com/asterdex/api-docs/blob/master/aster-finance-spot-api.md#full-ticker-per-symbol" /><br />
+        /// <a href="https://asterdex.github.io/aster-api-website/spot-v3/websocket-market-streams/#complete-ticker-for-all-trading-pairs-on-the-entire-market" /><br />
         /// Endpoint:<br />
         /// !ticker@arr
         /// </para>
@@ -203,7 +203,7 @@ namespace Aster.Net.Interfaces.Clients.SpotV3Api
         /// Subscribe to price ticker updates
         /// <para>
         /// Docs:<br />
-        /// <a href="https://github.com/asterdex/api-docs/blob/master/aster-finance-spot-api.md#full-ticker-per-symbol" /><br />
+        /// <a href="https://asterdex.github.io/aster-api-website/spot-v3/websocket-market-streams/#full-ticker-per-symbol" /><br />
         /// Endpoint:<br />
         /// &lt;symbol&gt;@ticker
         /// </para>
@@ -218,7 +218,7 @@ namespace Aster.Net.Interfaces.Clients.SpotV3Api
         /// Subscribe to price ticker updates
         /// <para>
         /// Docs:<br />
-        /// <a href="https://github.com/asterdex/api-docs/blob/master/aster-finance-spot-api.md#full-ticker-per-symbol" /><br />
+        /// <a href="https://asterdex.github.io/aster-api-website/spot-v3/websocket-market-streams/#full-ticker-per-symbol" /><br />
         /// Endpoint:<br />
         /// &lt;symbol&gt;@ticker
         /// </para>
@@ -233,7 +233,7 @@ namespace Aster.Net.Interfaces.Clients.SpotV3Api
         /// Subscribe to book ticker updates for all symbols
         /// <para>
         /// Docs:<br />
-        /// <a href="https://github.com/asterdex/api-docs/blob/master/aster-finance-spot-api.md#best-order-book-information-by-symbol" /><br />
+        /// <a href="https://asterdex.github.io/aster-api-website/spot-v3/websocket-market-streams/#best-order-book-information-across-the-entire-market" /><br />
         /// Endpoint:<br />
         /// !bookTicker
         /// </para>
@@ -247,7 +247,7 @@ namespace Aster.Net.Interfaces.Clients.SpotV3Api
         /// Subscribe to book ticker updates
         /// <para>
         /// Docs:<br />
-        /// <a href="https://github.com/asterdex/api-docs/blob/master/aster-finance-spot-api.md#best-order-book-information-by-symbol" /><br />
+        /// <a href="https://asterdex.github.io/aster-api-website/spot-v3/websocket-market-streams/#best-order-book-information-by-symbol" /><br />
         /// Endpoint:<br />
         /// &lt;symbol&gt;@bookTicker
         /// </para>
@@ -262,7 +262,7 @@ namespace Aster.Net.Interfaces.Clients.SpotV3Api
         /// Subscribe to book ticker updates
         /// <para>
         /// Docs:<br />
-        /// <a href="https://github.com/asterdex/api-docs/blob/master/aster-finance-spot-api.md#best-order-book-information-by-symbol" /><br />
+        /// <a href="https://asterdex.github.io/aster-api-website/spot-v3/websocket-market-streams/#best-order-book-information-by-symbol" /><br />
         /// Endpoint:<br />
         /// &lt;symbol&gt;@bookTicker
         /// </para>
@@ -277,7 +277,7 @@ namespace Aster.Net.Interfaces.Clients.SpotV3Api
         /// More info about high-performance mode can be found here: <a href="https://cryptoexchange.jkorf.dev/client-libs/features/performance" />
         /// <para>
         /// Docs:<br />
-        /// <a href="https://github.com/asterdex/api-docs/blob/master/aster-finance-spot-api.md#best-order-book-information-by-symbol" /><br />
+        /// <a href="https://asterdex.github.io/aster-api-website/spot-v3/websocket-market-streams/#best-order-book-information-by-symbol" /><br />
         /// Endpoint:<br />
         /// &lt;symbol&gt;@bookTicker
         /// </para>
@@ -292,7 +292,7 @@ namespace Aster.Net.Interfaces.Clients.SpotV3Api
         /// Subscribe to snapshot order book updates for the top x rows
         /// <para>
         /// Docs:<br />
-        /// <a href="https://github.com/asterdex/api-docs/blob/master/aster-finance-spot-api.md#limited-depth-information" /><br />
+        /// <a href="https://asterdex.github.io/aster-api-website/spot-v3/websocket-market-streams/#limited-depth-information" /><br />
         /// Endpoint:<br />
         /// &lt;symbol&gt;@depth&lt;levels&gt;[@&lt;updateInterval&gt;ms]
         /// </para>
@@ -309,7 +309,7 @@ namespace Aster.Net.Interfaces.Clients.SpotV3Api
         /// Subscribe to snapshot order book updates for the top x rows
         /// <para>
         /// Docs:<br />
-        /// <a href="https://github.com/asterdex/api-docs/blob/master/aster-finance-spot-api.md#limited-depth-information" /><br />
+        /// <a href="https://asterdex.github.io/aster-api-website/spot-v3/websocket-market-streams/#limited-depth-information" /><br />
         /// Endpoint:<br />
         /// &lt;symbol&gt;@depth&lt;levels&gt;[@&lt;updateInterval&gt;ms]
         /// </para>
@@ -326,7 +326,7 @@ namespace Aster.Net.Interfaces.Clients.SpotV3Api
         /// More info about high-performance mode can be found here: <a href="https://cryptoexchange.jkorf.dev/client-libs/features/performance" />
         /// <para>
         /// Docs:<br />
-        /// <a href="https://github.com/asterdex/api-docs/blob/master/aster-finance-spot-api.md#limited-depth-information" /><br />
+        /// <a href="https://asterdex.github.io/aster-api-website/spot-v3/websocket-market-streams/#limited-depth-information" /><br />
         /// Endpoint:<br />
         /// &lt;symbol&gt;@depth&lt;levels&gt;[@&lt;updateInterval&gt;ms]
         /// </para>
@@ -343,7 +343,7 @@ namespace Aster.Net.Interfaces.Clients.SpotV3Api
         /// Subscribe to order book difference updates
         /// <para>
         /// Docs:<br />
-        /// <a href="https://github.com/asterdex/api-docs/blob/master/aster-finance-spot-api.md#incremental-depth-information" /><br />
+        /// <a href="https://asterdex.github.io/aster-api-website/spot-v3/websocket-market-streams/#incremental-depth-information" /><br />
         /// Endpoint:<br />
         /// &lt;symbol&gt;@depth[@&lt;updateInterval&gt;ms]
         /// </para>
@@ -359,7 +359,7 @@ namespace Aster.Net.Interfaces.Clients.SpotV3Api
         /// Subscribe to order book difference updates
         /// <para>
         /// Docs:<br />
-        /// <a href="https://github.com/asterdex/api-docs/blob/master/aster-finance-spot-api.md#incremental-depth-information" /><br />
+        /// <a href="https://asterdex.github.io/aster-api-website/spot-v3/websocket-market-streams/#incremental-depth-information" /><br />
         /// Endpoint:<br />
         /// &lt;symbol&gt;@depth[@&lt;updateInterval&gt;ms]
         /// </para>
@@ -376,7 +376,7 @@ namespace Aster.Net.Interfaces.Clients.SpotV3Api
         /// More info about high-performance mode can be found here: <a href="https://cryptoexchange.jkorf.dev/client-libs/features/performance" />
         /// <para>
         /// Docs:<br />
-        /// <a href="https://github.com/asterdex/api-docs/blob/master/aster-finance-spot-api.md#incremental-depth-information" /><br />
+        /// <a href="https://asterdex.github.io/aster-api-website/spot-v3/websocket-market-streams/#incremental-depth-information" /><br />
         /// Endpoint:<br />
         /// &lt;symbol&gt;@depth[@&lt;updateInterval&gt;ms]
         /// </para>
@@ -392,7 +392,7 @@ namespace Aster.Net.Interfaces.Clients.SpotV3Api
         /// Subscribes to the account update stream. Listen key is automatically obtained by the client and will be renewed as needed
         /// <para>
         /// Docs:<br />
-        /// <a href="https://github.com/asterdex/api-docs/blob/master/aster-finance-spot-api.md#payload-account_update" /><br />
+        /// <a href="https://asterdex.github.io/aster-api-website/spot-v3/websocket-account-info/#websocket-account-information-push" /><br />
         /// Endpoint:<br />
         /// &lt;listenKey&gt;
         /// </para>
@@ -410,7 +410,7 @@ namespace Aster.Net.Interfaces.Clients.SpotV3Api
         /// Subscribes to the account update stream. Prior to using this, the <see cref="IAsterRestClientSpotV3ApiAccount.StartUserStreamAsync(CancellationToken)">restClient.SpotApi.Account.StartUserStreamAsync</see> method should be called to start the stream and obtaining a listen key.
         /// <para>
         /// Docs:<br />
-        /// <a href="https://github.com/asterdex/api-docs/blob/master/aster-finance-spot-api.md#payload-account_update" /><br />
+        /// <a href="https://asterdex.github.io/aster-api-website/spot-v3/websocket-account-info/#websocket-account-information-push" /><br />
         /// Endpoint:<br />
         /// &lt;listenKey&gt;
         /// </para>

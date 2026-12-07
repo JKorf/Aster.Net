@@ -19,7 +19,7 @@ namespace Aster.Net.Interfaces.Clients.FuturesV3Api
         /// Subscribe to aggregated trade updates
         /// <para>
         /// Docs:<br />
-        /// <a href="https://github.com/asterdex/api-docs/blob/master/aster-finance-futures-api.md#aggregate-trade-streams" /><br />
+        /// <a href="https://asterdex.github.io/aster-api-website/futures-v3/websocket-market-streams/#aggregate-trade-streams" /><br />
         /// Endpoint:<br />
         /// &lt;symbol&gt;@aggTrade
         /// </para>
@@ -34,7 +34,7 @@ namespace Aster.Net.Interfaces.Clients.FuturesV3Api
         /// Subscribe to aggregated trade updates
         /// <para>
         /// Docs:<br />
-        /// <a href="https://github.com/asterdex/api-docs/blob/master/aster-finance-futures-api.md#aggregate-trade-streams" /><br />
+        /// <a href="https://asterdex.github.io/aster-api-website/futures-v3/websocket-market-streams/#aggregate-trade-streams" /><br />
         /// Endpoint:<br />
         /// &lt;symbol&gt;@aggTrade
         /// </para>
@@ -50,7 +50,7 @@ namespace Aster.Net.Interfaces.Clients.FuturesV3Api
         /// More info about high-performance mode can be found here: <a href="https://cryptoexchange.jkorf.dev/client-libs/features/performance" />
         /// <para>
         /// Docs:<br />
-        /// <a href="https://github.com/asterdex/api-docs/blob/master/aster-finance-futures-api.md#aggregate-trade-streams" /><br />
+        /// <a href="https://asterdex.github.io/aster-api-website/futures-v3/websocket-market-streams/#aggregate-trade-streams" /><br />
         /// Endpoint:<br />
         /// &lt;symbol&gt;@aggTrade
         /// </para>
@@ -65,7 +65,7 @@ namespace Aster.Net.Interfaces.Clients.FuturesV3Api
         /// Subscribe to mark price updates
         /// <para>
         /// Docs:<br />
-        /// <a href="https://github.com/asterdex/api-docs/blob/master/aster-finance-futures-api.md#mark-price-stream" /><br />
+        /// <a href="https://asterdex.github.io/aster-api-website/futures-v3/websocket-market-streams/#mark-price-stream" /><br />
         /// Endpoint:<br />
         /// &lt;symbol&gt;@markPrice[@1s]
         /// </para>
@@ -81,7 +81,7 @@ namespace Aster.Net.Interfaces.Clients.FuturesV3Api
         /// Subscribe to mark price updates
         /// <para>
         /// Docs:<br />
-        /// <a href="https://github.com/asterdex/api-docs/blob/master/aster-finance-futures-api.md#mark-price-stream" /><br />
+        /// <a href="https://asterdex.github.io/aster-api-website/futures-v3/websocket-market-streams/#mark-price-stream" /><br />
         /// Endpoint:<br />
         /// &lt;symbol&gt;@markPrice[@1s]
         /// </para>
@@ -97,7 +97,7 @@ namespace Aster.Net.Interfaces.Clients.FuturesV3Api
         /// Subscribe to mark price updates for all symbols
         /// <para>
         /// Docs:<br />
-        /// <a href="https://github.com/asterdex/api-docs/blob/master/aster-finance-futures-api.md#mark-price-stream-for-all-market" /><br />
+        /// <a href="https://asterdex.github.io/aster-api-website/futures-v3/websocket-market-streams/#mark-price-stream-for-all-market" /><br />
         /// Endpoint:<br />
         /// !markPrice@arr[@1s]
         /// </para>
@@ -112,7 +112,7 @@ namespace Aster.Net.Interfaces.Clients.FuturesV3Api
         /// Subscribe to kline/candlestick updates
         /// <para>
         /// Docs:<br />
-        /// <a href="https://github.com/asterdex/api-docs/blob/master/aster-finance-futures-api.md#klinecandlestick-streams" /><br />
+        /// <a href="https://asterdex.github.io/aster-api-website/futures-v3/websocket-market-streams/#klinecandlestick-streams" /><br />
         /// Endpoint:<br />
         /// &lt;symbol&gt;@kline_&lt;interval&gt;
         /// </para>
@@ -128,7 +128,7 @@ namespace Aster.Net.Interfaces.Clients.FuturesV3Api
         /// Subscribe to kline/candlestick updates
         /// <para>
         /// Docs:<br />
-        /// <a href="https://github.com/asterdex/api-docs/blob/master/aster-finance-futures-api.md#klinecandlestick-streams" /><br />
+        /// <a href="https://asterdex.github.io/aster-api-website/futures-v3/websocket-market-streams/#klinecandlestick-streams" /><br />
         /// Endpoint:<br />
         /// &lt;symbol&gt;@kline_&lt;interval&gt;
         /// </para>
@@ -144,7 +144,7 @@ namespace Aster.Net.Interfaces.Clients.FuturesV3Api
         /// Subscribe to kline/candlestick updates
         /// <para>
         /// Docs:<br />
-        /// <a href="https://github.com/asterdex/api-docs/blob/master/aster-finance-futures-api.md#klinecandlestick-streams" /><br />
+        /// <a href="https://asterdex.github.io/aster-api-website/futures-v3/websocket-market-streams/#klinecandlestick-streams" /><br />
         /// Endpoint:<br />
         /// &lt;symbol&gt;@kline_&lt;interval&gt;
         /// </para>
@@ -160,7 +160,7 @@ namespace Aster.Net.Interfaces.Clients.FuturesV3Api
         /// Subscribe to kline/candlestick updates
         /// <para>
         /// Docs:<br />
-        /// <a href="https://github.com/asterdex/api-docs/blob/master/aster-finance-futures-api.md#klinecandlestick-streams" /><br />
+        /// <a href="https://asterdex.github.io/aster-api-website/futures-v3/websocket-market-streams/#klinecandlestick-streams" /><br />
         /// Endpoint:<br />
         /// &lt;symbol&gt;@kline_&lt;interval&gt;
         /// </para>
@@ -176,7 +176,7 @@ namespace Aster.Net.Interfaces.Clients.FuturesV3Api
         /// Subscribe to mini price ticker updates for all symbols
         /// <para>
         /// Docs:<br />
-        /// <a href="https://github.com/asterdex/api-docs/blob/master/aster-finance-futures-api.md#all-market-mini-tickers-stream" /><br />
+        /// <a href="https://asterdex.github.io/aster-api-website/futures-v3/websocket-market-streams/#all-market-mini-tickers-stream" /><br />
         /// Endpoint:<br />
         /// !miniTicker@arr
         /// </para>
@@ -190,7 +190,7 @@ namespace Aster.Net.Interfaces.Clients.FuturesV3Api
         /// Subscribe to mini price ticker updates
         /// <para>
         /// Docs:<br />
-        /// <a href="https://github.com/asterdex/api-docs/blob/master/aster-finance-futures-api.md#individual-symbol-mini-ticker-stream" /><br />
+        /// <a href="https://asterdex.github.io/aster-api-website/futures-v3/websocket-market-streams/#individual-symbol-mini-ticker-stream" /><br />
         /// Endpoint:<br />
         /// &lt;symbol&gt;@miniTicker
         /// </para>
@@ -205,7 +205,7 @@ namespace Aster.Net.Interfaces.Clients.FuturesV3Api
         /// Subscribe to mini price ticker updates
         /// <para>
         /// Docs:<br />
-        /// <a href="https://github.com/asterdex/api-docs/blob/master/aster-finance-futures-api.md#individual-symbol-mini-ticker-stream" /><br />
+        /// <a href="https://asterdex.github.io/aster-api-website/futures-v3/websocket-market-streams/#individual-symbol-mini-ticker-stream" /><br />
         /// Endpoint:<br />
         /// &lt;symbol&gt;@miniTicker
         /// </para>
@@ -221,7 +221,7 @@ namespace Aster.Net.Interfaces.Clients.FuturesV3Api
         /// More info about high-performance mode can be found here: <a href="https://cryptoexchange.jkorf.dev/client-libs/features/performance" />
         /// <para>
         /// Docs:<br />
-        /// <a href="https://github.com/asterdex/api-docs/blob/master/aster-finance-futures-api.md#individual-symbol-mini-ticker-stream" /><br />
+        /// <a href="https://asterdex.github.io/aster-api-website/futures-v3/websocket-market-streams/#individual-symbol-mini-ticker-stream" /><br />
         /// Endpoint:<br />
         /// &lt;symbol&gt;@miniTicker
         /// </para>
@@ -236,7 +236,7 @@ namespace Aster.Net.Interfaces.Clients.FuturesV3Api
         /// Subscribe to price ticker updates for all symbols
         /// <para>
         /// Docs:<br />
-        /// <a href="https://github.com/asterdex/api-docs/blob/master/aster-finance-futures-api.md#all-market-tickers-streams" /><br />
+        /// <a href="https://asterdex.github.io/aster-api-website/futures-v3/websocket-market-streams/#all-market-tickers-streams" /><br />
         /// Endpoint:<br />
         /// !ticker@arr
         /// </para>
@@ -250,7 +250,7 @@ namespace Aster.Net.Interfaces.Clients.FuturesV3Api
         /// Subscribe to price ticker updates
         /// <para>
         /// Docs:<br />
-        /// <a href="https://github.com/asterdex/api-docs/blob/master/aster-finance-futures-api.md#individual-symbol-ticker-streams" /><br />
+        /// <a href="https://asterdex.github.io/aster-api-website/futures-v3/websocket-market-streams/#individual-symbol-ticker-streams" /><br />
         /// Endpoint:<br />
         /// &lt;symbol&gt;@ticker
         /// </para>
@@ -265,7 +265,7 @@ namespace Aster.Net.Interfaces.Clients.FuturesV3Api
         /// Subscribe to price ticker updates
         /// <para>
         /// Docs:<br />
-        /// <a href="https://github.com/asterdex/api-docs/blob/master/aster-finance-futures-api.md#individual-symbol-ticker-streams" /><br />
+        /// <a href="https://asterdex.github.io/aster-api-website/futures-v3/websocket-market-streams/#individual-symbol-ticker-streams" /><br />
         /// Endpoint:<br />
         /// &lt;symbol&gt;@ticker
         /// </para>
@@ -280,7 +280,7 @@ namespace Aster.Net.Interfaces.Clients.FuturesV3Api
         /// Subscribe to book ticker updates for all symbols
         /// <para>
         /// Docs:<br />
-        /// <a href="https://github.com/asterdex/api-docs/blob/master/aster-finance-futures-api.md#all-book-tickers-stream" /><br />
+        /// <a href="https://asterdex.github.io/aster-api-website/futures-v3/websocket-market-streams/#all-book-tickers-stream" /><br />
         /// Endpoint:<br />
         /// !bookTicker
         /// </para>
@@ -294,7 +294,7 @@ namespace Aster.Net.Interfaces.Clients.FuturesV3Api
         /// Subscribe to book ticker updates
         /// <para>
         /// Docs:<br />
-        /// <a href="https://github.com/asterdex/api-docs/blob/master/aster-finance-futures-api.md#individual-symbol-book-ticker-streams" /><br />
+        /// <a href="https://asterdex.github.io/aster-api-website/futures-v3/websocket-market-streams/#individual-symbol-book-ticker-streams" /><br />
         /// Endpoint:<br />
         /// &lt;symbol&gt;@bookTicker
         /// </para>
@@ -309,7 +309,7 @@ namespace Aster.Net.Interfaces.Clients.FuturesV3Api
         /// Subscribe to book ticker updates
         /// <para>
         /// Docs:<br />
-        /// <a href="https://github.com/asterdex/api-docs/blob/master/aster-finance-futures-api.md#individual-symbol-book-ticker-streams" /><br />
+        /// <a href="https://asterdex.github.io/aster-api-website/futures-v3/websocket-market-streams/#individual-symbol-book-ticker-streams" /><br />
         /// Endpoint:<br />
         /// &lt;symbol&gt;@bookTicker
         /// </para>
@@ -324,7 +324,7 @@ namespace Aster.Net.Interfaces.Clients.FuturesV3Api
         /// More info about high-performance mode can be found here: <a href="https://cryptoexchange.jkorf.dev/client-libs/features/performance" />
         /// <para>
         /// Docs:<br />
-        /// <a href="https://github.com/asterdex/api-docs/blob/master/aster-finance-futures-api.md#individual-symbol-book-ticker-streams" /><br />
+        /// <a href="https://asterdex.github.io/aster-api-website/futures-v3/websocket-market-streams/#individual-symbol-book-ticker-streams" /><br />
         /// Endpoint:<br />
         /// &lt;symbol&gt;@bookTicker
         /// </para>
@@ -339,7 +339,7 @@ namespace Aster.Net.Interfaces.Clients.FuturesV3Api
         /// Subscribe to liquidation updates for all symbols
         /// <para>
         /// Docs:<br />
-        /// <a href="https://github.com/asterdex/api-docs/blob/master/aster-finance-futures-api.md#all-market-liquidation-order-streams" /><br />
+        /// <a href="https://asterdex.github.io/aster-api-website/futures-v3/websocket-market-streams/#all-market-liquidation-order-streams" /><br />
         /// Endpoint:<br />
         /// !forceOrder@arr
         /// </para>
@@ -353,7 +353,7 @@ namespace Aster.Net.Interfaces.Clients.FuturesV3Api
         /// Subscribe to liquidation updates
         /// <para>
         /// Docs:<br />
-        /// <a href="https://github.com/asterdex/api-docs/blob/master/aster-finance-futures-api.md#liquidation-order-streams" /><br />
+        /// <a href="https://asterdex.github.io/aster-api-website/futures-v3/websocket-market-streams/#liquidation-order-streams" /><br />
         /// Endpoint:<br />
         /// &lt;symbol&gt;@forceOrder
         /// </para>
@@ -368,7 +368,7 @@ namespace Aster.Net.Interfaces.Clients.FuturesV3Api
         /// Subscribe to liquidation updates
         /// <para>
         /// Docs:<br />
-        /// <a href="https://github.com/asterdex/api-docs/blob/master/aster-finance-futures-api.md#liquidation-order-streams" /><br />
+        /// <a href="https://asterdex.github.io/aster-api-website/futures-v3/websocket-market-streams/#liquidation-order-streams" /><br />
         /// Endpoint:<br />
         /// &lt;symbol&gt;@forceOrder
         /// </para>
@@ -383,7 +383,7 @@ namespace Aster.Net.Interfaces.Clients.FuturesV3Api
         /// Subscribe to snapshot order book updates for the top x rows
         /// <para>
         /// Docs:<br />
-        /// <a href="https://github.com/asterdex/api-docs/blob/master/aster-finance-futures-api.md#partial-book-depth-streams" /><br />
+        /// <a href="https://asterdex.github.io/aster-api-website/futures-v3/websocket-market-streams/#partial-book-depth-streams" /><br />
         /// Endpoint:<br />
         /// &lt;symbol&gt;@depth&lt;levels&gt;[@&lt;updateInterval&gt;ms]
         /// </para>
@@ -400,7 +400,7 @@ namespace Aster.Net.Interfaces.Clients.FuturesV3Api
         /// Subscribe to snapshot order book updates for the top x rows
         /// <para>
         /// Docs:<br />
-        /// <a href="https://github.com/asterdex/api-docs/blob/master/aster-finance-futures-api.md#partial-book-depth-streams" /><br />
+        /// <a href="https://asterdex.github.io/aster-api-website/futures-v3/websocket-market-streams/#partial-book-depth-streams" /><br />
         /// Endpoint:<br />
         /// &lt;symbol&gt;@depth&lt;levels&gt;[@&lt;updateInterval&gt;ms]
         /// </para>
@@ -418,7 +418,7 @@ namespace Aster.Net.Interfaces.Clients.FuturesV3Api
         /// More info about high-performance mode can be found here: <a href="https://cryptoexchange.jkorf.dev/client-libs/features/performance" />
         /// <para>
         /// Docs:<br />
-        /// <a href="https://github.com/asterdex/api-docs/blob/master/aster-finance-futures-api.md#partial-book-depth-streams" /><br />
+        /// <a href="https://asterdex.github.io/aster-api-website/futures-v3/websocket-market-streams/#partial-book-depth-streams" /><br />
         /// Endpoint:<br />
         /// &lt;symbol&gt;@depth&lt;levels&gt;[@&lt;updateInterval&gt;ms]
         /// </para>
@@ -435,7 +435,7 @@ namespace Aster.Net.Interfaces.Clients.FuturesV3Api
         /// Subscribe to order book difference updates
         /// <para>
         /// Docs:<br />
-        /// <a href="https://github.com/asterdex/api-docs/blob/master/aster-finance-futures-api.md#diff-book-depth-streams" /><br />
+        /// <a href="https://asterdex.github.io/aster-api-website/futures-v3/websocket-market-streams/#diff-book-depth-streams" /><br />
         /// Endpoint:<br />
         /// &lt;symbol&gt;@depth[@&lt;updateInterval&gt;ms]
         /// </para>
@@ -451,7 +451,7 @@ namespace Aster.Net.Interfaces.Clients.FuturesV3Api
         /// Subscribe to order book difference updates
         /// <para>
         /// Docs:<br />
-        /// <a href="https://github.com/asterdex/api-docs/blob/master/aster-finance-futures-api.md#diff-book-depth-streams" /><br />
+        /// <a href="https://asterdex.github.io/aster-api-website/futures-v3/websocket-market-streams/#diff-book-depth-streams" /><br />
         /// Endpoint:<br />
         /// &lt;symbol&gt;@depth[@&lt;updateInterval&gt;ms]
         /// </para>
@@ -467,7 +467,7 @@ namespace Aster.Net.Interfaces.Clients.FuturesV3Api
         /// More info about high-performance mode can be found here: <a href="https://cryptoexchange.jkorf.dev/client-libs/features/performance" />
         /// <para>
         /// Docs:<br />
-        /// <a href="https://github.com/asterdex/api-docs/blob/master/aster-finance-futures-api.md#diff-book-depth-streams" /><br />
+        /// <a href="https://asterdex.github.io/aster-api-website/futures-v3/websocket-market-streams/#diff-book-depth-streams" /><br />
         /// Endpoint:<br />
         /// &lt;symbol&gt;@depth[@&lt;updateInterval&gt;ms]
         /// </para>
@@ -483,7 +483,7 @@ namespace Aster.Net.Interfaces.Clients.FuturesV3Api
         /// Subscribes to the account update stream. Listen key is automatically obtained by the client and will be renewed as needed
         /// <para>
         /// Docs:<br />
-        /// <a href="https://github.com/asterdex/api-docs/blob/master/aster-finance-futures-api.md#event-user-data-stream-expired" /><br />
+        /// <a href="https://asterdex.github.io/aster-api-website/futures-v3/user-data-streams/#overview" /><br />
         /// Endpoint:<br />
         /// &lt;listenKey&gt;
         /// </para>
@@ -507,7 +507,7 @@ namespace Aster.Net.Interfaces.Clients.FuturesV3Api
         /// Subscribes to the account update stream. Prior to using this, the <see cref="IAsterRestClientFuturesV3ApiAccount.StartUserStreamAsync(CancellationToken)">restClient.FuturesApi.Account.StartUserStreamAsync</see> method should be called to start the stream and obtaining a listen key.
         /// <para>
         /// Docs:<br />
-        /// <a href="https://github.com/asterdex/api-docs/blob/master/aster-finance-futures-api.md#event-user-data-stream-expired" /><br />
+        /// <a href="https://asterdex.github.io/aster-api-website/futures-v3/user-data-streams/#overview" /><br />
         /// Endpoint:<br />
         /// &lt;listenKey&gt;
         /// </para>

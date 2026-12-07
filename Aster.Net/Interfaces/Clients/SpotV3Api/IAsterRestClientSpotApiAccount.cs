@@ -59,7 +59,7 @@ namespace Aster.Net.Interfaces.Clients.SpotV3Api
         /// Start a user stream. The resulting listen key can be used to subscribe to the user stream using the socket client. The stream will close after 60 minutes unless <see cref="KeepAliveUserStreamAsync">KeepAliveUserStreamAsync</see> is called.
         /// <para>
         /// Docs:<br />
-        /// <a href="https://asterdex.github.io/aster-api-website/spot-v3/websocket-account-info/#listen-key-spot-account" /><br />
+        /// <a href="https://asterdex.github.io/aster-api-website/spot-v3/websocket-account-info/#generate-listen-key-user_stream" /><br />
         /// Endpoint:<br />
         /// POST /api/v3/listenKey
         /// </para>

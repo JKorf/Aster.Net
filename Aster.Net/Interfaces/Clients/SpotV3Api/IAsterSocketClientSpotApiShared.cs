@@ -30,6 +30,7 @@ namespace Aster.Net.Interfaces.Clients.SpotV3Api
         ISubscribeBalancesSocket,
         ISubscribeKlinesSocket,
         ISubscribeOrderBookSocket,
-        ISubscribeSpotOrdersSocket
+        ISubscribeSpotOrdersSocket,
+        ISubscribeIncrementalOrderBookSocket
     { }
 }

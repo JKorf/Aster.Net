@@ -32,6 +32,7 @@ namespace Aster.Net.Interfaces.Clients.FuturesV3Api
         ISubscribeKlinesSocket,
         ISubscribeBalancesSocket,
         ISubscribeFuturesOrdersSocket,
-        ISubscribePositionsSocket
+        ISubscribePositionsSocket,
+        ISubscribeIncrementalOrderBookSocket
     { }
 }

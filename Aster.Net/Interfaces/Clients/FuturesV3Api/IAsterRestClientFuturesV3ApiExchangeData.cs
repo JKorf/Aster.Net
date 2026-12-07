@@ -68,7 +68,7 @@ namespace Aster.Net.Interfaces.Clients.FuturesV3Api
         /// Get trade history
         /// <para>
         /// Docs:<br />
-        /// <a href="https://asterdex.github.io/aster-api-website/futures-v3/market-data/#old-trades-lookup-market_data" /><br />
+        /// <a href="https://asterdex.github.io/aster-api-website/futures-v3/market-data/#old-trades-lookup" /><br />
         /// Endpoint:<br />
         /// GET /fapi/v3/historicalTrades
         /// </para>

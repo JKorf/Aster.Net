@@ -40,7 +40,7 @@ namespace Aster.Net.Interfaces.Clients.SpotV3Api
         /// Get order book snapshot
         /// <para>
         /// Docs:<br />
-        /// <a href="https://asterdex.github.io/aster-api-website/spot-v3/market-data/#depth-informationn" /><br />
+        /// <a href="https://asterdex.github.io/aster-api-website/spot-v3/market-data/#depth-information" /><br />
         /// Endpoint:<br />
         /// GET /api/v3/depth
         /// </para>

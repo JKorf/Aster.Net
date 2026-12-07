@@ -6,6 +6,7 @@ using Aster.Net.Objects.Options;
 using Aster.Net.SymbolOrderBooks;
 using CryptoExchange.Net;
 using CryptoExchange.Net.Interfaces;
+using CryptoExchange.Net.OrderBook.V2.Interfaces;
 using CryptoExchange.Net.SharedApis;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.Logging;
@@ -78,6 +79,7 @@ namespace Microsoft.Extensions.DependencyInjection
             services.Add(new ServiceDescriptor(typeof(IAsterSocketClient), x => { return new AsterSocketClient(x.GetRequiredService<IOptions<AsterSocketOptions>>(), x.GetRequiredService<ILoggerFactory>()); }, socketClientLifeTime ?? ServiceLifetime.Singleton));
 
             services.AddTransient<IAsterOrderBookFactory, AsterOrderBookFactory>();
+            services.AddTransient<IClientOrderBookFactory, AsterClientOrderBookFactory>();
             services.AddTransient<IAsterTrackerFactory, AsterTrackerFactory>();
             services.AddTransient<ITrackerFactory, AsterTrackerFactory>();
             services.AddSingleton<IAsterUserClientProvider, AsterUserClientProvider>(x =>

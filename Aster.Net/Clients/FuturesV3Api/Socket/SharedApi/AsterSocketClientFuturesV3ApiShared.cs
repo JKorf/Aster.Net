@@ -35,7 +35,8 @@ namespace Aster.Net.Clients.FuturesV3Api
                 SubscribeFuturesOrderOptions,
                 SubscribeKlineOptions,
                 SubscribeOrderBookOptions,
-                SubscribePositionOptions
+                SubscribePositionOptions,
+                SubscribeIncrementalOrderBookOptions
                 );
         }
 

@@ -34,7 +34,8 @@ namespace Aster.Net.Clients.SpotV3Api
                 SubscribeBalanceOptions,
                 SubscribeSpotOrderOptions,
                 SubscribeKlineOptions,
-                SubscribeOrderBookOptions
+                SubscribeOrderBookOptions,
+                SubscribeIncrementalOrderBookOptions
                 );
         }
 
