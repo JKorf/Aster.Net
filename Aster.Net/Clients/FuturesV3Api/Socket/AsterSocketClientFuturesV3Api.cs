@@ -36,7 +36,7 @@ namespace Aster.Net.Clients.FuturesV3Api
     internal partial class AsterSocketClientFuturesV3Api : SocketApiClient<AsterEnvironment, AsterV3AuthenticationProvider, AsterCredentials>, IAsterSocketClientFuturesV3Api
     {
         #region fields
-        private readonly AsterSocketClientFuturesV3SharedApi _sharedApi;
+        private readonly Lazy<AsterSocketClientFuturesV3SharedApi> _sharedApi;
 
         protected override ErrorMapping ErrorMapping => AsterErrors.FuturesErrors;
 
@@ -73,7 +73,7 @@ namespace Aster.Net.Clients.FuturesV3Api
         {
             _loggerFactory = loggerFactory;
 
-            _sharedApi = new AsterSocketClientFuturesV3SharedApi(this);
+            _sharedApi = new(() => new AsterSocketClientFuturesV3SharedApi(this));
 
             RateLimiter = AsterExchange.RateLimiter.Socket;
 
@@ -570,9 +570,9 @@ namespace Aster.Net.Clients.FuturesV3Api
         }
 
         /// <inheritdoc />
-        public IAsterSocketClientFuturesV3ApiShared SharedClient => _sharedApi;
+        public IAsterSocketClientFuturesV3ApiShared SharedClient => _sharedApi.Value;
         /// <inheritdoc />
-        public IAsterSocketClientFuturesV3SharedApi SharedApi => _sharedApi;
+        public IAsterSocketClientFuturesV3SharedApi SharedApi => _sharedApi.Value;
 
         /// <inheritdoc />
         public override string FormatSymbol(string baseAsset, string quoteAsset, TradingMode tradingMode, DateTime? deliverDate = null)

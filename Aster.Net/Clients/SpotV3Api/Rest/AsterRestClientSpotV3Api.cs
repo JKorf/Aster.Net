@@ -23,7 +23,7 @@ namespace Aster.Net.Clients.SpotV3Api
     internal partial class AsterRestClientSpotV3Api : RestApiClient<AsterEnvironment, AsterV3AuthenticationProvider, AsterCredentials>, IAsterRestClientSpotV3Api
     {
         #region fields 
-        private readonly AsterRestClientSpotV3SharedApi _sharedApi;
+        private readonly Lazy<AsterRestClientSpotV3SharedApi> _sharedApi;
 
         protected override IRestMessageHandler MessageHandler { get; } = new AsterRestMessageHandler(AsterErrors.SpotErrors);
         protected override ErrorMapping ErrorMapping => AsterErrors.SpotErrors;
@@ -58,7 +58,7 @@ namespace Aster.Net.Clients.SpotV3Api
             ExchangeData = new AsterRestClientSpotV3ApiExchangeData(_logger, this);
             Trading = new AsterRestClientSpotV3ApiTrading(_logger, this);
 
-            _sharedApi = new AsterRestClientSpotV3SharedApi(this);
+            _sharedApi = new(() => new AsterRestClientSpotV3SharedApi(this));
 
             RequestBodyEmptyContent = "";
             RequestBodyFormat = RequestBodyFormat.FormData;
@@ -114,8 +114,8 @@ namespace Aster.Net.Clients.SpotV3Api
             => AsterExchange.FormatSymbol(baseAsset, quoteAsset, tradingMode, deliverDate);
 
         /// <inheritdoc />
-        public IAsterRestClientSpotV3ApiShared SharedClient => _sharedApi;
+        public IAsterRestClientSpotV3ApiShared SharedClient => _sharedApi.Value;
         /// <inheritdoc />
-        public IAsterRestClientSpotV3SharedApi SharedApi => _sharedApi;
+        public IAsterRestClientSpotV3SharedApi SharedApi => _sharedApi.Value;
     }
 }

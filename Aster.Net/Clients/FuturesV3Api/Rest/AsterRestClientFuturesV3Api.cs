@@ -23,7 +23,7 @@ namespace Aster.Net.Clients.FuturesV3Api
     internal partial class AsterRestClientFuturesV3Api : RestApiClient<AsterEnvironment, AsterV3AuthenticationProvider, AsterCredentials>, IAsterRestClientFuturesV3Api
     {
         #region fields 
-        private readonly AsterRestClientFuturesV3SharedApi _sharedApi;
+        private readonly Lazy<AsterRestClientFuturesV3SharedApi> _sharedApi;
 
         protected override IRestMessageHandler MessageHandler { get; } = new AsterRestMessageHandler(AsterErrors.FuturesErrors);
         protected override ErrorMapping ErrorMapping => AsterErrors.FuturesErrors;
@@ -57,7 +57,7 @@ namespace Aster.Net.Clients.FuturesV3Api
             ExchangeData = new AsterRestClientFuturesV3ApiExchangeData(_logger, this);
             Trading = new AsterRestClientFuturesV3ApiTrading(_logger, this);
 
-            _sharedApi = new AsterRestClientFuturesV3SharedApi(this);
+            _sharedApi = new(() => new AsterRestClientFuturesV3SharedApi(this));
 
             StandardRequestHeaders = new Dictionary<string, string>
             {
@@ -110,8 +110,8 @@ namespace Aster.Net.Clients.FuturesV3Api
             => AsterExchange.FormatSymbol(baseAsset, quoteAsset, tradingMode, deliverDate);
 
         /// <inheritdoc />
-        public IAsterRestClientFuturesV3ApiShared SharedClient => _sharedApi;
-        public IAsterRestClientFuturesV3SharedApi SharedApi => _sharedApi;
+        public IAsterRestClientFuturesV3ApiShared SharedClient => _sharedApi.Value;
+        public IAsterRestClientFuturesV3SharedApi SharedApi => _sharedApi.Value;
 
     }
 }

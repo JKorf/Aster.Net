@@ -36,7 +36,7 @@ namespace Aster.Net.Clients.SpotV3Api
     internal partial class AsterSocketClientSpotV3Api : SocketApiClient<AsterEnvironment, AsterV3AuthenticationProvider, AsterCredentials>, IAsterSocketClientSpotV3Api
     {
         #region fields
-        private readonly AsterSocketClientSpotV3SharedApi _sharedApi;
+        private readonly Lazy<AsterSocketClientSpotV3SharedApi> _sharedApi;
 
         protected override ErrorMapping ErrorMapping => AsterErrors.SpotErrors;
         private readonly ILoggerFactory? _loggerFactory;
@@ -72,7 +72,7 @@ namespace Aster.Net.Clients.SpotV3Api
         {
             _loggerFactory = loggerFactory;
 
-            _sharedApi = new AsterSocketClientSpotV3SharedApi(this);
+            _sharedApi = new(() => new AsterSocketClientSpotV3SharedApi(this));
 
             RateLimiter = AsterExchange.RateLimiter.Socket;
 
@@ -468,9 +468,9 @@ namespace Aster.Net.Clients.SpotV3Api
         }
 
         /// <inheritdoc />
-        public IAsterSocketClientSpotV3ApiShared SharedClient => _sharedApi;
+        public IAsterSocketClientSpotV3ApiShared SharedClient => _sharedApi.Value;
         /// <inheritdoc />
-        public IAsterSocketClientSpotV3SharedApi SharedApi => _sharedApi;
+        public IAsterSocketClientSpotV3SharedApi SharedApi => _sharedApi.Value;
 
         /// <inheritdoc />
         public override string FormatSymbol(string baseAsset, string quoteAsset, TradingMode tradingMode, DateTime? deliverDate = null)
