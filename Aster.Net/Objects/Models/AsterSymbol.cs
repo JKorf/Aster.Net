@@ -132,6 +132,11 @@ namespace Aster.Net.Objects.Models
         [JsonPropertyName("timeInForce")]
         public TimeInForce[] TimeInForce { get; set; } = Array.Empty<TimeInForce>();
         /// <summary>
+        /// ["<c>marginModeRestriction</c>"] Margin mode restriction
+        /// </summary>
+        [JsonPropertyName("marginModeRestriction")]
+        public string? MarginModeRestriction { get; set; }
+        /// <summary>
         /// Filter for the max accuracy of the price for this symbol
         /// </summary>
         [JsonIgnore]
